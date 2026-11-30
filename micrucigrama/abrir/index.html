@@ -6,30 +6,131 @@
 <title>Mi Crucigrama: te han enviado un crucigrama</title>
 <meta name="robots" content="noindex">
 <meta name="apple-itunes-app" content="app-id=6839546429">
+<meta name="description" content="Un crucigrama hecho con sus propias palabras. Ábrelo gratis con la app Mi Crucigrama.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mi Crucigrama">
+<meta property="og:title" content="Te han enviado un crucigrama">
+<meta property="og:description" content="Hecho con sus propias palabras. Ábrelo gratis con la app Mi Crucigrama para iPhone y iPad.">
+<meta property="og:image" content="https://lsmgamesstudio-ui.github.io/micrucigrama/vista_previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icono.png">
 <style>
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#F4EEE6;color:#291F1B}
   main{max-width:520px;margin:0 auto;padding:40px 24px;text-align:center}
   img{width:120px;height:120px;border-radius:27px;box-shadow:0 6px 18px rgba(0,0,0,.15)}
   h1{font-family:Georgia,serif;font-size:30px;margin:22px 0 8px}
+  h2{font-family:Georgia,serif;font-size:24px;margin:0 0 8px}
   p{font-size:19px;line-height:1.5;color:#4A3F39}
   ol{text-align:left;font-size:19px;line-height:1.6;padding-left:26px}
   .boton{display:block;margin:26px 0 12px;padding:18px;border-radius:16px;background:#7A5C51;color:#fff;font-size:20px;font-weight:600;text-decoration:none}
+  .crea{margin:34px 0 10px;padding:24px 22px 8px;border-radius:20px;background:#fff;box-shadow:0 4px 16px rgba(60,40,25,.10)}
+  .crea p{font-size:18px}
+  .crea .boton{background:#fff;color:#7A5C51;border:2px solid #7A5C51;margin:18px 0 16px}
   .nota{font-size:15px;color:#6B635D}
 </style>
 </head>
 <body>
 <main>
-  <img src="../icono.png" alt="Icono de Mi Crucigrama">
-  <h1>Te han enviado un crucigrama</h1>
-  <p>Está hecho con sus propias palabras. Para jugarlo necesitas la app <strong>Mi Crucigrama</strong>, que es gratis.</p>
-  <a class="boton" href="https://apps.apple.com/app/id6839546429">Descargar Mi Crucigrama</a>
+  <img src="../icono.png" alt="Icono de Mi Crucigrama" data-t="alt">
+  <h1 data-t="titulo">Te han enviado un crucigrama</h1>
+  <p data-t="intro">Está hecho con sus propias palabras. Para jugarlo necesitas la app <strong>Mi Crucigrama</strong>, que es gratis.</p>
+  <a class="boton" href="https://apps.apple.com/app/id6839546429" data-t="descargar">Descargar Mi Crucigrama</a>
   <ol>
-    <li>Descarga la app (gratis, sin cuentas ni anuncios). Por ahora, para iPhone y iPad.</li>
-    <li>Vuelve a escanear el código QR con la cámara del iPhone o del iPad.</li>
-    <li>Toca «Mi Crucigrama» y ¡a jugar!</li>
+    <li data-t="paso1">Descarga la app (gratis, sin cuentas ni anuncios). Por ahora, para iPhone y iPad.</li>
+    <li data-t="paso2">Vuelve a escanear el código QR con la cámara del iPhone o del iPad.</li>
+    <li data-t="paso3">Toca «Mi Crucigrama» y ¡a jugar!</li>
   </ol>
-  <p class="nota">Esta página no lee ni guarda el crucigrama: va dentro del código o cifrado, y solo se abre en la app. <a href="../privacidad/">Privacidad</a></p>
+  <section class="crea">
+    <h2 data-t="creaTitulo">¿Te ha gustado la idea?</h2>
+    <p data-t="creaTexto">Con la misma app puedes hacer el tuyo: escribe vuestras palabras y pistas, añade fotos y notas de voz, y envíalo o imprímelo. Un regalo distinto para un cumpleaños, un aniversario o Navidad.</p>
+    <a class="boton" href="https://apps.apple.com/app/id6839546429" data-t="creaBoton">Crear el mío</a>
+  </section>
+  <p class="nota"><span data-t="nota">Esta página no lee ni guarda el crucigrama: va dentro del código o cifrado, y solo se abre en la app.</span> <a href="../privacidad/" data-t="privacidad">Privacidad</a></p>
 </main>
+<script>
+(function () {
+  var T = {
+    en: {
+      alt: "My Crossword icon", titulo: "Someone sent you a crossword",
+      intro: "It's made with their own words. To play it you need the free app <strong>My Crossword</strong>.",
+      descargar: "Download My Crossword",
+      paso1: "Download the app (free, no accounts or ads). For now, for iPhone and iPad.",
+      paso2: "Scan the QR code again with the iPhone or iPad camera.",
+      paso3: "Tap “My Crossword” and start playing!",
+      creaTitulo: "Like the idea?",
+      creaTexto: "With the same app you can make your own: write your words and clues, add photos and voice notes, then send it or print it. A different gift for a birthday, an anniversary or Christmas.",
+      creaBoton: "Make my own",
+      nota: "This page doesn't read or store the crossword: it travels inside the code or encrypted, and only opens in the app.",
+      privacidad: "Privacy", privacidadUrl: "../privacidad/#en"
+    },
+    pt: {
+      alt: "Ícone de Minhas Palavras Cruzadas", titulo: "Enviaram-lhe palavras cruzadas",
+      intro: "Foram feitas com as palavras de quem as enviou. Para jogar precisa da app gratuita <strong>Minhas Palavras Cruzadas</strong>.",
+      descargar: "Descarregar a app",
+      paso1: "Descarregue a app (gratuita, sem contas nem anúncios). Por agora, para iPhone e iPad.",
+      paso2: "Volte a ler o código QR com a câmara do iPhone ou do iPad.",
+      paso3: "Toque em «Minhas Palavras Cruzadas» e a jogar!",
+      creaTitulo: "Gostou da ideia?",
+      creaTexto: "Com a mesma app pode fazer as suas: escreva as vossas palavras e pistas, junte fotos e notas de voz, e envie ou imprima. Um presente diferente para um aniversário ou para o Natal.",
+      creaBoton: "Criar as minhas",
+      nota: "Esta página não lê nem guarda as palavras cruzadas: vão dentro do código ou cifradas, e só se abrem na app.",
+      privacidad: "Privacidade", privacidadUrl: "../privacidad/#en"
+    },
+    fr: {
+      alt: "Icône de Mes Mots Croisés", titulo: "On vous a envoyé des mots croisés",
+      intro: "Ils sont faits avec ses propres mots. Pour y jouer, il vous faut l'app gratuite <strong>Mes Mots Croisés</strong>.",
+      descargar: "Télécharger Mes Mots Croisés",
+      paso1: "Téléchargez l'app (gratuite, sans compte ni publicité). Pour l'instant, sur iPhone et iPad.",
+      paso2: "Scannez à nouveau le code QR avec l'appareil photo de l'iPhone ou de l'iPad.",
+      paso3: "Touchez « Mes Mots Croisés » et à vous de jouer !",
+      creaTitulo: "L'idée vous plaît ?",
+      creaTexto: "Avec la même app, vous pouvez créer les vôtres : écrivez vos mots et vos indices, ajoutez des photos et des messages vocaux, puis envoyez-les ou imprimez-les. Un cadeau différent pour un anniversaire ou pour Noël.",
+      creaBoton: "Créer les miens",
+      nota: "Cette page ne lit ni ne conserve la grille : elle voyage dans le code ou chiffrée, et ne s'ouvre que dans l'app.",
+      privacidad: "Confidentialité", privacidadUrl: "../privacidad/#en"
+    },
+    de: {
+      alt: "Symbol von Mein Kreuzworträtsel", titulo: "Jemand hat dir ein Kreuzworträtsel geschickt",
+      intro: "Es ist mit eigenen Worten gemacht. Zum Spielen brauchst du die kostenlose App <strong>Mein Kreuzworträtsel</strong>.",
+      descargar: "Mein Kreuzworträtsel laden",
+      paso1: "Lade die App (kostenlos, ohne Konto und ohne Werbung). Vorerst für iPhone und iPad.",
+      paso2: "Scanne den QR-Code noch einmal mit der Kamera des iPhone oder iPad.",
+      paso3: "Tippe auf „Mein Kreuzworträtsel“ und los geht's!",
+      creaTitulo: "Gefällt dir die Idee?",
+      creaTexto: "Mit derselben App machst du dein eigenes: schreib eure Wörter und Hinweise, füg Fotos und Sprachnotizen hinzu und verschick oder druck es. Ein besonderes Geschenk zum Geburtstag, Jahrestag oder zu Weihnachten.",
+      creaBoton: "Mein eigenes erstellen",
+      nota: "Diese Seite liest und speichert das Rätsel nicht: Es steckt im Code oder ist verschlüsselt und öffnet sich nur in der App.",
+      privacidad: "Datenschutz", privacidadUrl: "../privacidad/#en"
+    },
+    it: {
+      alt: "Icona di Il Mio Cruciverba", titulo: "Ti hanno inviato un cruciverba",
+      intro: "È fatto con le sue parole. Per giocarci ti serve l'app gratuita <strong>Il Mio Cruciverba</strong>.",
+      descargar: "Scarica Il Mio Cruciverba",
+      paso1: "Scarica l'app (gratis, senza account né pubblicità). Per ora, per iPhone e iPad.",
+      paso2: "Inquadra di nuovo il codice QR con la fotocamera dell'iPhone o dell'iPad.",
+      paso3: "Tocca «Il Mio Cruciverba» e gioca!",
+      creaTitulo: "Ti piace l'idea?",
+      creaTexto: "Con la stessa app puoi fare il tuo: scrivi le vostre parole e definizioni, aggiungi foto e note vocali, poi invialo o stampalo. Un regalo diverso per un compleanno, un anniversario o Natale.",
+      creaBoton: "Crea il mio",
+      nota: "Questa pagina non legge né salva il cruciverba: viaggia dentro il codice o cifrato, e si apre solo nell'app.",
+      privacidad: "Privacy", privacidadUrl: "../privacidad/#en"
+    }
+  };
+  var idioma = (navigator.language || "es").slice(0, 2).toLowerCase();
+  var t = T[idioma];
+  if (!t) return;
+  document.documentElement.lang = idioma;
+  document.title = t.titulo;
+  var nodos = document.querySelectorAll("[data-t]");
+  for (var i = 0; i < nodos.length; i++) {
+    var clave = nodos[i].getAttribute("data-t");
+    if (clave === "alt") nodos[i].alt = t.alt;
+    else if (t[clave] !== undefined) nodos[i].innerHTML = t[clave];
+    if (clave === "privacidad") nodos[i].href = t.privacidadUrl;
+  }
+})();
+</script>
 </body>
 </html>
