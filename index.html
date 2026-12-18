@@ -305,6 +305,21 @@
   .js .aparece{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
   .js .aparece.vista{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){.js .aparece{opacity:1;transform:none;transition:none}*{transition-duration:0s !important}}
+
+  /* Entradas desde redes: las tiendas quedan juntas y el juego permanece visible. */
+  .desde-red #inicio .diapo:first-of-type .acciones .boton--azul{background:#1971cf;color:#fff}
+  @media(max-width:900px){
+    #inicio .diapo:first-of-type::before{background:linear-gradient(180deg,rgba(8,15,28,.76),rgba(8,15,28,.04) 18%,rgba(8,15,28,.12) 29%,rgba(8,15,28,.86) 52%,var(--fondo) 92%)}
+  }
+  @media(max-width:760px){
+    .desde-red #inicio .diapo:first-of-type .caja{padding-top:clamp(170px,32svh,340px);padding-bottom:72px}
+    .desde-red #inicio .diapo:first-of-type .acciones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
+    .desde-red #inicio .diapo:first-of-type .acciones .boton{padding:10px 4px;gap:6px;font-size:clamp(14px,4vw,17px)}
+    .desde-red #inicio .diapo:first-of-type .acciones a:last-child{grid-column:1/-1;min-height:40px}
+    .desde-red #inicio .diapo:first-of-type .datos{display:none}
+    .desde-red #inicio .diapo:first-of-type .entradilla{font-size:1rem;line-height:1.45}
+    .desde-red #inicio .diapo:first-of-type .fondo{object-position:center 42%}
+  }
 </style>
 </head>
 <body>
@@ -363,31 +378,26 @@
 
     <article class="diapo activa" aria-roledescription="noticia" aria-label="1 / 3">
       <picture>
-        <source media="(max-width: 900px)" srcset="img/noticias/minicity-navidad-fondo-movil.webp">
-        <img class="fondo" src="img/noticias/minicity-navidad-fondo.webp" alt="" width="1600" height="844" fetchpriority="high">
+        <source media="(max-width: 900px)" srcset="img/noticias/minicity-140.webp">
+        <img class="fondo" src="img/noticias/minicity-fondo.webp" alt="" width="1600" height="844" fetchpriority="high">
       </picture>
       <div class="caja con-moviles">
         <div>
-          <span class="chapa"><span class="punto punto--verde" aria-hidden="true"></span><span class="es">Evento de Navidad · del 1 al 31 de diciembre</span><span class="en">Christmas event · December 1–31</span><span class="pt">Evento de Natal · de 1 a 31 de dezembro</span><span class="fr">Événement de Noël · du 1er au 31 décembre</span><span class="de">Weihnachts-Event · 1. bis 31. Dezember</span><span class="it">Evento di Natale · dall'1 al 31 dicembre</span><span class="ja">クリスマスイベント · 12月1日〜31日</span></span>
+          <span class="chapa"><span class="punto punto--verde" aria-hidden="true"></span><span class="es">Tu ciudad, tus decisiones</span><span class="en">Your city, your decisions</span><span class="pt">Sua cidade, suas decisões</span><span class="fr">Ta ville, tes décisions</span><span class="de">Deine Stadt, deine Entscheidungen</span><span class="it">La tua città, le tue scelte</span><span class="ja">街の未来はあなた次第</span></span>
           <h2 class="nombre"><img src="iconos/minicity.png" alt="" width="192" height="192">Mini City</h2>
           <p class="entradilla">
-            <span class="es">En diciembre tu ciudad se cubre de nieve: árboles de Navidad, luces en las calles, muñecos de nieve y tres edificios de temporada para decorarla. Ponte al volante y pasea entre la nieve, o haz de taxista en plena Navidad.</span>
-            <span class="en">In December your city is covered in snow: Christmas trees, lights along the streets, snowmen and three seasonal buildings to decorate it. Get behind the wheel and drive through the snow, or play taxi driver over the holidays.</span>
-            <span class="pt">Em dezembro sua cidade fica coberta de neve: árvores de Natal, luzes nas ruas, bonecos de neve e três prédios de temporada para decorar. Pegue o volante e passeie pela neve, ou seja taxista em pleno Natal.</span>
-            <span class="fr">En décembre, ta ville se couvre de neige : sapins de Noël, guirlandes dans les rues, bonshommes de neige et trois bâtiments de saison pour la décorer. Prends le volant et balade-toi dans la neige, ou joue au taxi en pleine période de Noël.</span>
-            <span class="de">Im Dezember liegt deine Stadt unter Schnee: Weihnachtsbäume, Lichter in den Straßen, Schneemänner und drei saisonale Gebäude zum Schmücken. Setz dich ans Steuer und fahr durch den Schnee oder spiel Taxi mitten in der Weihnachtszeit.</span>
-            <span class="it">A dicembre la tua città si copre di neve: alberi di Natale, luci per le strade, pupazzi di neve e tre edifici di stagione per decorarla. Mettiti al volante e fai un giro tra la neve, o fai il tassista in pieno Natale.</span><span class="ja">12月、あなたの街は雪に包まれます。クリスマスツリー、街灯りのイルミネーション、雪だるま、そして飾りつけ用の季節限定の建物が3つ。ハンドルを握って雪の街をドライブしたり、クリスマスのタクシー運転手になったりしましょう。</span>
+            <span class="es">Empieza con una calle y decide dónde construir las primeras casas. ¿Podrás ampliar los servicios sin dejar la ciudad en números rojos?</span><span class="en">Start with one street and choose where to build your first homes. Can you expand city services without going into debt?</span><span class="pt">Comece com uma rua e escolha onde construir as primeiras casas. Consegue ampliar os serviços sem deixar a cidade no vermelho?</span><span class="fr">Commence par une rue et choisis où construire les premières maisons. Pourras-tu développer les services sans mettre ta ville dans le rouge ?</span><span class="de">Beginne mit einer Straße und entscheide, wo die ersten Häuser stehen. Kannst du die Versorgung ausbauen, ohne rote Zahlen zu schreiben?</span><span class="it">Parti da una strada e scegli dove costruire le prime case. Riuscirai a potenziare i servizi senza mandare in rosso il bilancio?</span><span class="ja">まずは道を一本引いて、最初の家を建てる場所を決めよう。街の財政を赤字にせずに、公共サービスを充実させられるかな？</span>
           </p>
           <div class="acciones">
-            <a class="boton boton--azul" href="https://play.google.com/store/apps/details?id=com.lsm.games.studio.minicity&amp;referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dnavidad" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg>Google Play</a>
+            <a class="boton boton--azul" href="https://play.google.com/store/apps/details?id=com.lsm.games.studio.minicity&amp;referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dmc140" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg>Google Play</a>
             <a class="boton boton--claro" href="https://apps.apple.com/app/id6821879606" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg>App Store</a>
             <a class="boton boton--claro" href="#juegos"><span class="es">Todos nuestros juegos</span><span class="en">All our games</span><span class="pt">Todos os nossos jogos</span><span class="fr">Tous nos jeux</span><span class="de">Alle unsere Spiele</span><span class="it">Tutti i nostri giochi</span><span class="ja">すべてのゲーム</span><svg aria-hidden="true"><use href="#i-flecha"/></svg></a>
           </div>
           <p class="datos"><span class="es">Android · iOS · Gratis · Construcción de ciudades</span><span class="en">Android · iOS · Free · City builder</span><span class="pt">Android · iOS · Grátis · Construção de cidades</span><span class="fr">Android · iOS · Gratuit · City-builder</span><span class="de">Android · iOS · Kostenlos · Städtebau</span><span class="it">Android · iOS · Gratis · Costruzione di città</span><span class="ja">Android · iOS · 無料 · 街づくり</span></p>
         </div>
         <div class="moviles" aria-hidden="true">
-          <div class="movil movil--atras"><img src="img/noticias/minicity-navidad-2.webp" alt="" width="520" height="924" loading="lazy"></div>
-          <div class="movil movil--delante"><img src="img/noticias/minicity-navidad-1.webp" alt="" width="520" height="924" loading="lazy"></div>
+          <div class="movil movil--atras"><img src="img/noticias/minicity-2.webp" alt="" width="520" height="924" loading="lazy"></div>
+          <div class="movil movil--delante"><img src="img/noticias/minicity-1.webp" alt="" width="520" height="924" loading="lazy"></div>
         </div>
       </div>
     </article>
@@ -801,6 +811,36 @@
 <script>
 (function(){
   var raiz=document.documentElement;
+  // Identificar la red en la visita actual, sin cookies ni datos de usuario.
+  var canalLSM = (function(){
+    var redes = {instagram:'instagram.com', youtube:'youtube.com', tiktok:'tiktok.com', x:'x.com',
+      facebook:'facebook.com',linkedin:'linkedin.com',reddit:'reddit.com'};
+    var canales = Object.keys(redes);
+    var q = new URLSearchParams(location.search);
+    var nombre = (q.get('utm_source') || '').toLowerCase();
+    if (q.has('utm_source')) return canales.includes(nombre) ? nombre : '';
+    if (!document.referrer) return '';
+    try {
+      var host = new URL(document.referrer).hostname;
+      if (host === 't.co' || host === 'twitter.com') return 'x';
+      if (host === 'youtu.be') return 'youtube';
+      return canales.find(function(k){return host === redes[k] || host.endsWith('.'+redes[k])}) || '';
+    } catch(e) {return ''}
+  })();
+  if (canalLSM) {
+    raiz.classList.add('desde-red');
+    document.querySelectorAll('a[href^="https://play.google.com/store/apps/details?"]').forEach(function(a){
+      var u = new URL(a.href);
+      var tags = new URLSearchParams(u.searchParams.get('referrer') || '');
+      tags.set('utm_source',canalLSM);
+      tags.set('utm_medium','social');
+      tags.set('utm_campaign','perfil');
+      tags.set('utm_content',a.closest('#inicio') ? 'portada' : 'catalogo');
+      u.searchParams.set('referrer',tags.toString());
+      a.href = u.href;
+    });
+  }
+
   raiz.classList.add('js');
 
   // Idioma: el que se eligio la ultima vez; si no, el del navegador (si no es ninguno de los siete, ingles).
@@ -855,7 +895,7 @@
   var diapos=[].slice.call(portada.querySelectorAll('.diapo'));
   var puntos=[].slice.call(portada.querySelectorAll('.puntos button'));
   var ahora=0, espera=5000, queda=espera, desde=0, reloj=null, motivos={};
-  var sinAuto=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var sinAuto=!!canalLSM || !!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
   if(sinAuto)portada.classList.add('sin-auto');
   function parada(){for(var k in motivos)if(motivos[k])return true;return sinAuto}
   function seguir(){clearTimeout(reloj);reloj=null;if(parada())return;desde=Date.now();reloj=setTimeout(function(){ir(ahora+1)},queda)}
